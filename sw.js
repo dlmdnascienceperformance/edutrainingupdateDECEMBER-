@@ -1,5 +1,5 @@
-const CACHE = 'dashboard-v5';
-const FILES = ['./', './index.html', './dashboard.html?v=5', './icon-192.png', './icon-512.png'];
+const CACHE = 'entreno-v6';
+const FILES = ['./', './index.html', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
@@ -14,8 +14,7 @@ self.addEventListener('activate', e => {
   );
 });
 
-// Primero intenta internet (siempre ves la última versión);
-// si no hay conexión, usa la copia guardada.
+// Primero internet (siempre la última versión); sin conexión, usa la copia guardada.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   e.respondWith(

@@ -1,4 +1,4 @@
-const CACHE = 'entreno-v6';
+const CACHE = 'entreno-v7';
 const FILES = ['./', './index.html', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
